@@ -1,19 +1,21 @@
-# 🎫 Support tickets template
+# ☀️ Solar PV System and Battery Calculator
 
-A simple Streamlit app showing an internal tool that lets you create, manage, and visualize support tickets. 
+A Streamlit app to estimate:
+- Required solar PV array size (kW)
+- Number of solar panels
+- Required battery capacity (kWh and Ah)
+- Indicative system cost
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://support-tickets-template.streamlit.app/)
+## Run locally
 
-### How to run it on your own machine
+1. Install dependencies
 
-1. Install the requirements
+```bash
+pip install -r requirements.txt
+```
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+2. Start the app
 
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```bash
+streamlit run streamlit_app.py
+```
